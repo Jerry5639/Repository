@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a2420">
+  <title>松间 · 一刻</title>
+  <link rel="icon" type="image/png" href="icons/icon32.png">
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <svg class="landscape" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" focusable="false">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#061918"/>
+          <stop offset=".26" stop-color="#102f2c"/>
+          <stop offset=".48" stop-color="#365b50"/>
+          <stop offset=".61" stop-color="#8f8872"/>
+          <stop offset=".69" stop-color="#d2a079"/>
+          <stop offset=".74" stop-color="#9b7f63"/>
+          <stop offset=".82" stop-color="#39584d"/>
+          <stop offset="1" stop-color="#071c19"/>
+        </linearGradient>
+        <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffe0a9" stop-opacity=".9"/>
+          <stop offset=".2" stop-color="#f4bd85" stop-opacity=".46"/>
+          <stop offset=".55" stop-color="#e2a075" stop-opacity=".14"/>
+          <stop offset="1" stop-color="#e2a075" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="sunDisc" cx="42%" cy="38%" r="65%">
+          <stop offset="0" stop-color="#fff5d9"/>
+          <stop offset=".55" stop-color="#ffd59a"/>
+          <stop offset="1" stop-color="#eeac6e"/>
+        </radialGradient>
+        <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#506e60"/>
+          <stop offset="1" stop-color="#284a42"/>
+        </linearGradient>
+        <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#274b43"/>
+          <stop offset="1" stop-color="#14342f"/>
+        </linearGradient>
+        <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#13312c"/>
+          <stop offset="1" stop-color="#091e1b"/>
+        </linearGradient>
+        <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0e2a25"/>
+          <stop offset="1" stop-color="#051412"/>
+        </linearGradient>
+        <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#f1d8b6" stop-opacity="0"/>
+          <stop offset=".45" stop-color="#f6dec0" stop-opacity=".3"/>
+          <stop offset=".72" stop-color="#f1d8b6" stop-opacity=".12"/>
+          <stop offset="1" stop-color="#f1d8b6" stop-opacity="0"/>
+        </linearGradient>
+        <filter id="soft" x="-10%" y="-60%" width="120%" height="220%">
+          <feGaussianBlur stdDeviation="22"/>
+        </filter>
+        <g id="pine">
+          <path d="M50 2 L70 46 L59 44 L82 96 L67 94 L96 152 L56 150 L56 198 L44 198 L44 150 L4 152 L33 94 L18 96 L41 44 L30 46 Z"/>
+        </g>
+        <g id="pineSlim">
+          <path d="M50 0 L66 52 L58 50 L77 104 L65 102 L88 160 L55 156 L55 200 L45 200 L45 156 L12 160 L35 102 L23 104 L42 50 L34 52 Z"/>
+        </g>
+      </defs>
+
+      <rect width="1600" height="1000" fill="url(#sky)"/>
+
+      <g fill="#f5e8cc">
+        <circle cx="178" cy="118" r="1.4" opacity=".62"/>
+        <circle cx="286" cy="72" r="1.1" opacity=".46"/>
+        <circle cx="372" cy="164" r="1" opacity=".4"/>
+        <circle cx="494" cy="96" r="1.5" opacity=".58"/>
+        <circle cx="604" cy="58" r="1" opacity=".38"/>
+        <circle cx="688" cy="142" r="1.2" opacity=".46"/>
+        <circle cx="792" cy="88" r="1" opacity=".35"/>
+        <circle cx="882" cy="176" r="1.3" opacity=".42"/>
+        <circle cx="1044" cy="70" r="1.1" opacity=".4"/>
+        <circle cx="1152" cy="128" r="1.4" opacity=".42"/>
+        <circle cx="1266" cy="64" r="1" opacity=".36"/>
+        <circle cx="1408" cy="148" r="1.2" opacity=".4"/>
+        <circle cx="1504" cy="92" r="1.5" opacity=".5"/>
+        <circle cx="548" cy="228" r="1" opacity=".3"/>
+        <circle cx="990" cy="252" r="1.1" opacity=".28"/>
+      </g>
+
+      <g fill="none" stroke="#eadbc0" stroke-width="2.2" stroke-linecap="round" opacity=".3">
+        <path d="M700 300 q 12 -10 24 0 q 12 -10 24 0"/>
+        <path d="M776 270 q 8 -7 16 0 q 8 -7 16 0"/>
+        <path d="M660 354 q 6 -5 12 0 q 6 -5 12 0"/>
+      </g>
+
+      <ellipse cx="940" cy="628" rx="520" ry="310" fill="url(#sunGlow)"/>
+      <circle cx="940" cy="608" r="64" fill="url(#sunDisc)"/>
+      <path d="M440 470 C 560 452 650 462 760 468 C 650 458 560 466 470 492 Z" fill="#f5d7b5" opacity=".1"/>
+      <path d="M1040 386 C 1130 368 1230 380 1340 388 C 1220 378 1140 386 1070 404 Z" fill="#f5d7b5" opacity=".08"/>
+
+      <path d="M0 688 C 130 660 235 616 365 647 C 495 678 565 612 700 622 C 840 634 900 588 1030 604 C 1155 620 1240 575 1365 592 C 1480 608 1540 634 1600 625 L1600 1000 L0 1000 Z" fill="url(#hillFar)" opacity=".82"/>
+
+      <g fill="#183c35" opacity=".78">
+        <use href="#pineSlim" transform="translate(40 538) scale(.6)"/>
+        <use href="#pine" transform="translate(94 506) scale(.72)"/>
+        <use href="#pineSlim" transform="translate(150 534) scale(.62)"/>
+        <use href="#pine" transform="translate(206 508) scale(.68)"/>
+        <use href="#pineSlim" transform="translate(262 536) scale(.58)"/>
+        <use href="#pine" transform="translate(320 512) scale(.64)"/>
+        <use href="#pineSlim" transform="translate(400 524) scale(.6)"/>
+        <use href="#pine" transform="translate(470 512) scale(.66)"/>
+        <use href="#pineSlim" transform="translate(560 518) scale(.6)"/>
+        <use href="#pine" transform="translate(620 510) scale(.64)"/>
+        <use href="#pineSlim" transform="translate(1210 508) scale(.66)"/>
+        <use href="#pine" transform="translate(1270 500) scale(.7)"/>
+        <use href="#pineSlim" transform="translate(1338 510) scale(.64)"/>
+        <use href="#pine" transform="translate(1400 490) scale(.72)"/>
+        <use href="#pineSlim" transform="translate(1472 500) scale(.68)"/>
+        <use href="#pine" transform="translate(1536 488) scale(.7)"/>
+      </g>
+
+      <rect x="-100" y="612" width="1800" height="150" fill="url(#mist)" opacity=".85" filter="url(#soft)"/>
+
+      <path d="M0 748 C 150 698 300 722 440 678 C 570 638 680 690 810 712 C 950 736 1060 670 1190 668 C 1330 666 1460 694 1600 658 L1600 1000 L0 1000 Z" fill="url(#hillMid)"/>
+
+      <g fill="#102f2a" opacity=".92">
+        <use href="#pine" transform="translate(664 594) scale(.66)"/>
+        <use href="#pineSlim" transform="translate(730 622) scale(.54)"/>
+        <use href="#pine" transform="translate(770 632) scale(.5)"/>
+        <use href="#pine" transform="translate(1208 578) scale(.62)"/>
+        <use href="#pineSlim" transform="translate(1276 600) scale(.55)"/>
+        <use href="#pine" transform="translate(1352 576) scale(.62)"/>
+        <use href="#pineSlim" transform="translate(1430 574) scale(.62)"/>
+        <use href="#pine" transform="translate(1500 570) scale(.62)"/>
+      </g>
+
+      <rect x="-80" y="704" width="1760" height="120" fill="url(#mist)" opacity=".55" filter="url(#soft)"/>
+
+      <path d="M0 822 C 170 780 320 800 470 826 C 640 856 760 804 920 812 C 1090 820 1230 790 1380 802 C 1480 810 1550 824 1600 812 L1600 1000 L0 1000 Z" fill="url(#hillNear)"/>
+      <path d="M0 906 C 190 868 350 888 520 902 C 690 916 820 900 990 890 C 1170 880 1390 878 1600 902 L1600 1000 L0 1000 Z" fill="url(#ground)"/>
+
+      <g fill="#0b2722">
+        <use href="#pine" transform="translate(30 662) scale(1.75)"/>
+        <use href="#pine" transform="translate(560 808) scale(1)"/>
+        <use href="#pineSlim" transform="translate(700 762) scale(1.16)"/>
+        <use href="#pine" transform="translate(1108 602) scale(2.05)"/>
+        <use href="#pineSlim" transform="translate(1440 510) scale(2.5)"/>
+      </g>
+      <g fill="#051613">
+        <use href="#pine" transform="translate(-100 590) scale(2.35)"/>
+        <use href="#pineSlim" transform="translate(140 740) scale(1.42)"/>
+        <use href="#pine" transform="translate(790 842) scale(.86)"/>
+        <use href="#pine" transform="translate(1220 464) scale(2.8)"/>
+        <use href="#pineSlim" transform="translate(1578 422) scale(3)"/>
+        <use href="#pine" transform="translate(1338 600) scale(2.15)"/>
+      </g>
+
+      <g fill="none" stroke="#2a5146" stroke-linecap="round" opacity=".65">
+        <path d="M310 968 q -4 -36 -19 -56" stroke-width="2.4"/>
+        <path d="M318 968 q 4 -28 18 -44" stroke-width="2"/>
+        <path d="M1038 972 q -2 -38 -17 -60" stroke-width="2.4"/>
+        <path d="M1046 972 q 6 -30 20 -46" stroke-width="2"/>
+        <path d="M968 964 q -2 -22 -11 -34" stroke-width="1.8"/>
+      </g>
+    </svg>
+
+    <div class="fireflies">
+      <i class="firefly"></i>
+      <i class="firefly"></i>
+      <i class="firefly"></i>
+      <i class="firefly"></i>
+      <i class="firefly"></i>
+      <i class="firefly"></i>
+      <i class="firefly"></i>
+      <i class="firefly"></i>
+      <i class="firefly"></i>
+    </div>
+    <div class="veil"></div>
+  </div>
+
+  <main class="page">
+    <header class="topbar">
+      <div class="brand" aria-label="松间一刻">
+        <svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="17.5" fill="none" stroke="currentColor" stroke-opacity=".24"/>
+          <path d="M28.5 8.5 A16 16 0 1 1 11.8 31.7" fill="none" stroke="#f3c784" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M20 11.5 L25.2 21 H22.3 L27.4 29.8 H12.6 L17.7 21 H14.8 Z" fill="#f6eedc"/>
+          <rect x="19" y="29" width="2" height="5" rx="1" fill="#f6eedc"/>
+        </svg>
+        <span class="brand-name">松间</span>
+        <span class="brand-mark">·</span>
+        <span class="brand-sub">一刻</span>
+      </div>
+      <p class="day-count">松间 · 第 <span id="dayOfYear">1</span> 日</p>
+    </header>
+
+    <div class="hero">
+      <section class="intro" aria-labelledby="hero-title">
+        <p class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span id="greeting">晚上好</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span id="dateLabel">12月29日 星期二</span>
+        </p>
+        <h1 id="hero-title">把此刻，<br><span>交给松林。</span></h1>
+        <div class="now-row">
+          <time class="clock" id="clock">20:41</time>
+          <p class="whisper" aria-label="此刻的松间">
+            <span id="whisperA">暮色把松林染深，</span>
+            <span id="whisperB">灯还为你亮着。</span>
+          </p>
+        </div>
+      </section>
+
+      <aside class="timer-card" id="timerCard" data-mode="focus" data-status="idle" aria-label="专注计时器">
+        <div class="card-head">
+          <div class="card-title">
+            <span class="card-lamp" aria-hidden="true"></span>
+            <span>一刻</span>
+            <span class="card-en">FOCUS</span>
+          </div>
+          <button type="button" class="icon-button" id="soundBtn" aria-pressed="true" aria-label="关闭完成提示音" title="完成提示音：开">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M4 9.5h3.2L12 5.8v12.4l-4.8-3.7H4z" fill="currentColor" fill-opacity=".12"/>
+              <g class="sound-waves">
+                <path d="M15.2 9.2a4 4 0 0 1 0 5.6"/>
+                <path d="M17.8 6.6a7.6 7.6 0 0 1 0 10.8"/>
+              </g>
+              <g class="sound-slash">
+                <path d="M15.5 9.5l5 5"/>
+                <path d="M20.5 9.5l-5 5"/>
+              </g>
+            </svg>
+          </button>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="计时模式">
+          <button type="button" class="mode-btn" data-mode="focus" aria-pressed="true">专注 <span>25</span></button>
+          <button type="button" class="mode-btn" data-mode="rest" aria-pressed="false">小憩 <span>5</span></button>
+        </div>
+
+        <div class="dial">
+          <svg class="dial-svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+            <circle class="dial-track" cx="100" cy="100" r="88"/>
+            <circle class="dial-inner" cx="100" cy="100" r="76"/>
+            <circle class="dial-progress" id="ringProgress" cx="100" cy="100" r="88" transform="rotate(-90 100 100)"/>
+            <g class="dial-marker" id="ringMarker">
+              <circle cx="100" cy="12" r="3.2"/>
+            </g>
+          </svg>
+          <div class="dial-center">
+            <span class="dial-state" id="dialState">准备专注</span>
+            <span class="dial-time" id="timeLeft" role="timer" aria-label="剩余时间">25:00</span>
+            <span class="dial-unit" id="dialUnit">FOCUS · 25 MIN</span>
+          </div>
+        </div>
+
+        <div class="timer-actions">
+          <button type="button" class="primary-btn" id="primaryBtn">开始这一刻</button>
+          <button type="button" class="reset-btn" id="resetBtn" aria-label="重置计时" title="重置计时 (R)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+              <path d="M3 3v5h5"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="card-foot">
+          <span class="stat-label">今日林间</span>
+          <span class="stat-value"><strong id="statSessions">0</strong> 刻专注 <span class="stat-dot" aria-hidden="true">·</span> <strong id="statMinutes">0</strong> 分钟</span>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <p class="footer-quote">“慢一点，松针不会催你。”</p>
+      <div class="footer-meta">
+        <span class="key-hint"><kbd>空格</kbd> 开始 / 暂停 <span class="meta-sep" aria-hidden="true">·</span> <kbd>R</kbd> 重置</span>
+        <span class="privacy">无账号 · 无网络 · 只记今天</span>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script src="newtab.js"></script>
+</body>
+</html>
